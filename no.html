@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Please... 🥺</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+    padding: 40px 32px;        /* reduced spacing */
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    max-width: 400px;          /* reduced from 500px */
+    width: 90%;                /* responsive */
+    animation: shake 0.5s ease-in-out;
+
+        }
+
+        @keyframes shake {
+            0%, 100% {
+                transform: translateX(0);
+            }
+            25% {
+                transform: translateX(-10px);
+            }
+            75% {
+                transform: translateX(10px);
+            }
+        }
+
+        .sad-emoji {
+            font-size: 5em;
+            margin-bottom: 20px;
+            animation: sad 2s ease-in-out infinite;
+        }
+
+        @keyframes sad {
+            0%, 100% {
+                transform: rotate(0deg);
+            }
+            50% {
+                transform: rotate(-10deg);
+            }
+        }
+
+        h1 {
+            color: #ff6b9d;
+            font-size: 2.8em;
+            margin-bottom: 30px;
+            animation: pulse 1s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.1);
+            }
+        }
+
+        .message {
+            font-size: 1.3em;
+            color: #555;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        .reasons {
+            text-align: left;
+            margin: 30px auto;
+            max-width: 350px;
+            font-size: 1.1em;
+            color: #666;
+        }
+
+        .reasons li {
+            margin: 15px 0;
+            padding-left: 10px;
+        }
+
+        button {
+            padding: 15px 50px;
+            font-size: 1.2em;
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            color: #333;
+            border: 2px solid #ff6b9d;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(255, 107, 157, 0.4);
+            background: linear-gradient(135deg, #fed6e3 0%, #a8edea 100%);
+        }
+
+        .pleading {
+            font-size: 1.5em;
+            margin-top: 20px;
+            animation: bounce 1s ease infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-5px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="sad-emoji">🥺</div>
+        <h1>Please Mann Jao Naa! 💔</h1>
+        <p class="message">
+            Just one coffee... aapko asha lagega, I promise! ☕
+        </p>
+        
+        <ul class="reasons">
+            <li>☕ Please meri cututuuuu green flag!</li>
+            <li>✨ Aajao Naadiya plsz</li>
+            <li>😊 Chlo aap diet coke bhi pee lena</li>
+            <li>🎵 Neeche dekho Anmol Neeche</li>
+        </ul>
+
+        <div class="pleading">🙏 Madam please? 🙏</div>
+
+        <button onclick="window.location.href='yes.html'">Okay Fine, Yes! 💕</button>
+    </div>
+</body>
+</html>
